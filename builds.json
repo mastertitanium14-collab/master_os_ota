@@ -1,13 +1,13 @@
 {
   "response": [
     {
-      "title": "Master OS 0.2 Blue",
-      "datetime": 1800000000,
-      "filename": "MasterOS_0.2_Blue.img.gz",
-      "id": "masteros_0_1_20261210",
+      "title": "Master OS 0.3 Blue",
+      "datetime": 1900000000,
+      "filename": "MasterOS_0.3_Blue.zip",
+      "id": "masteros_0_3_20261211",
       "romtype": "UNOFFICIAL",
-      "size": 3650000000,
-      "url": "https://github.com/mastertitanium14-collab/master_os_ota/releases/download/v0.2/MasterOS_0.2_Blue.img.gz",
+      "size": 304000,
+      "url": "https://github.com/mastertitanium14-collab/master_os_ota/releases/download/v0.3/MasterOS_0.3_Blue.zip",
       "version": "0.3"
     }
   ]
