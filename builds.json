@@ -1,13 +1,13 @@
 {
   "response": [
     {
-      "title": "Master OS 0.2 (Android 16)",
+      "title": "Master OS 0.2 Blue",
       "datetime": 1800000000,
-      "filename": "MasterOS_0.3.img",
+      "filename": "MasterOS_0.2_Blue.img.gz",
       "id": "masteros_0_1_20261210",
       "romtype": "UNOFFICIAL",
       "size": 3650000000,
-      "url": "https://github.com",
+      "url": "https://github.com/mastertitanium14-collab/master_os_ota/releases/download/v0.2/MasterOS_0.2_Blue.img.gz",
       "version": "0.3"
     }
   ]
